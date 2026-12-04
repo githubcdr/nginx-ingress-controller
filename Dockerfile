@@ -17,7 +17,7 @@
 #   - 00_drop-alias-root.patch (hardening: disables root/alias directives)
 # ==============================================================================
 
-ARG ALPINE_VERSION=3.24.4
+ARG ALPINE_VERSION=3.25.0
 ARG GO_VERSION=1.27-alpine3.24
 ARG INGRESS_NGINX_TAG=controller-v1.15.1
 ARG INGRESS_NGINX_COMMIT=0a5901f3c64f11e92e487799b8da3f00cca37515
